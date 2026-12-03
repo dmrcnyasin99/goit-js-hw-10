@@ -1,0 +1,82 @@
+@import url('./reset.css');
+@import url('./base.css');
+@import url('./container.css');
+@import url('./animations.css');
+@import url('./header.css');
+@import url('./vite-promo.css');
+@import url('./badges.css');
+@import url('./back-link.css');
+@import url('./footer.css');
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #2e2f42;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+h1 {
+  margin: 24px 0;
+  font-size: 32px;
+}
+
+.timer-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+#datetime-picker {
+  display: block;
+  width: 280px;
+  height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  background: white;
+  color: #2e2f42;
+  font-size: 16px;
+}
+
+button {
+  min-width: 75px;
+  height: 40px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #4e75ff;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #cfcfcf;
+  cursor: not-allowed;
+}
+
+.timer {
+  display: flex;
+  gap: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.value {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.label {
+  font-size: 16px;
+}
