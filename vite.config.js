@@ -6,13 +6,13 @@ import FullReload from 'vite-plugin-full-reload';
 import SortCss from 'postcss-sort-media-queries';
 
 export default defineConfig(({ command }) => ({
-  root: 'src',
+  root: 'src/public',
   publicDir: false,
   base: command === 'serve' ? '/' : '/goit-js-hw-10/',
 
   build: {
     sourcemap: true,
-    outDir: '../dist',
+    outDir: '../../dist',
     emptyOutDir: true,
     rollupOptions: {
       input: {
